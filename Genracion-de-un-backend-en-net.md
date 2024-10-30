@@ -14,10 +14,10 @@ Para comenzar a crear una API Web con .NET, sigue estos pasos:
 
 
 **dotnet run**
-*Instalar Dapper: Para consultar a la base de datos utilizando Dapper como ORM, instala el paquete con el siguiente comando:
+* Instalar Dapper: Para consultar a la base de datos utilizando Dapper como ORM, instala el paquete con el siguiente comando:
 
 
-dotnet add package Dapper
+**dotnet add package Dapper**
 *Creación de una Tabla de Ejemplo: A continuación, se presenta un script SQL para crear una tabla de ejemplo llamada users, que puedes utilizar para manipular datos en tu base de datos:
 
 *sql
