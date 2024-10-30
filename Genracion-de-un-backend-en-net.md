@@ -18,6 +18,7 @@ Para comenzar a crear una API Web con .NET, sigue estos pasos:
 
 
 **dotnet add package Dapper**
+*** dotnet add package Npgsql**
 
 *Creación de una Tabla de Ejemplo: A continuación, se presenta un script SQL para crear una tabla de ejemplo llamada users, que puedes utilizar para manipular datos en tu base de datos:
 
