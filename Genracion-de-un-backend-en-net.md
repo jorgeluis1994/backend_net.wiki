@@ -3,12 +3,11 @@ Para comenzar a crear una API Web con .NET, sigue estos pasos:
 
 1. Verificar la Versión de .NET: Asegúrate de que tienes .NET instalado en tu sistema ejecutando el siguiente comando:
 
+**dotnet --version**
+* Generar una Nueva Aplicación Web API: Crea un nuevo proyecto de API w1. eb con el siguiente comando, reemplazando NombreDeTuAPI con el nombre deseado para tu aplicación:
 
-dotnet --version
-Generar una Nueva Aplicación Web API: Crea un nuevo proyecto de API w1. eb con el siguiente comando, reemplazando NombreDeTuAPI con el nombre deseado para tu aplicación:
 
-
-dotnet new webapi -n NombreDeTuAPI
+**dotnet new webapi -n NombreDeTuAPI**
 *Crear un Archivo .gitignore: Es recomendable excluir archivos innecesarios del control de versiones. Puedes utilizar una plantilla para Visual Studio. Crea un archivo .gitignore en la raíz de tu proyecto con el siguiente contenido: [Plantilla Visual Studio .gitignore](https://github.com/github/gitignore/blob/main/VisualStudio.gitignore)
 
 *Ejecutar la Aplicación: Para iniciar tu aplicación, navega al directorio de tu proyecto y ejecuta:
