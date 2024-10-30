@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Port=5432;Database=tu_base_de_datos;Username=tu_usuario;Password=tu_contraseña;"
+  }
+}
