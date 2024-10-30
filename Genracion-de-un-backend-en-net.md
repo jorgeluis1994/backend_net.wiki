@@ -1,4 +1,5 @@
 * Primer paso ver la version de net **dotnet --version**
 * Generar la app web api **dotnet new webapi -n NombreDeTuAPI**
-* crear un git ignore https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
+* crear un git ignore** https://github.com/github/gitignore/blob/main/VisualStudio.gitignore**
+* ejecutar app **dotnet run**
 
