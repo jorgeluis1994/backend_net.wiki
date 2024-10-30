@@ -1,7 +1,7 @@
 Guía para Crear una API Web con .NET
 Para comenzar a crear una API Web con .NET, sigue estos pasos:
 
-Verificar la Versión de .NET: Asegúrate de que tienes .NET instalado en tu sistema ejecutando el siguiente comando:
+1. Verificar la Versión de .NET: Asegúrate de que tienes .NET instalado en tu sistema ejecutando el siguiente comando:
 
 bash
 Copiar código
